@@ -1,4 +1,4 @@
-package com.payvault.common_auth;
+package com.payvault.common.auth;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
